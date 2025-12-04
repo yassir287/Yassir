@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>site - Accueil & Contact</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="nav" role="navigation" aria-label="Navigation principale">
+        <div class="brand">Maquette</div>
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#contactez">Contactez-moi</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero ajouté avant la section 1 -->
+      <div class="hero" role="region" aria-label="Bannière d'accueil">
+        <h1>Bienvenue sur le site</h1>
+        <p class="lead">Bienvenue</p>
+      </div>
+
+      <!-- Section 1 -->
+      <section id="accueil" aria-labelledby="accueil-title">
+        <h2 id="accueil-title">Accueil</h2>
+        <p>Cette préoccupation numérique est très courante chez les anciens, mais on la trouve également parmi certains jeunes… qui ont d'autant plus honte de faire part de leurs difficultés que leur génération est ultra connectée et ouverte sur le monde grâce aux nouveaux outils numériques et digitaux.</p>
+        <p>L'informatique évolue par vagues successives, mais certaines innovations provoquent de véritables bouleversements. L'intelligence artificielle générative (IA générative) en fait partie. Capable de produire du texte, des images, du code ou même de la musique à partir de simples instructions, elle suscite autant d'enthousiasme que de craintes. Cet article propose un tour d'horizon de cette technologie, de ses promesses à ses limites.</p>
+      </section>
+
+      <!-- Section 2 -->
+      <section id="contactez" aria-labelledby="contactez-title">
+        <h2 id="contactez-title">Contactez-moi</h2>
+        <img src="https://picsum.photos/300/200" alt="Image contact" />
+        <form id="contactForm" method="POST" action="traitement.php" novalidate>
+          <label for="nom">Nom</label>
+          <input id="nom" name="nom" type="text" placeholder="Votre nom" required />
+
+          <label for="mail">Adresse mail</label>
+          <input id="mail" name="mail" type="email" placeholder="votre@exemple.com" required />
+
+          <button type="submit">Validez</button>
+          <div id="sentMsg" class="sent" role="status">Votre message est bien envoyé.</div>
+        </form>
+      </section>
+    </main>
+
+    <footer id="siteFooter" aria-label="Pied de page">
+      <p>page web faite par yassir himmi</p>
+    </footer>
+
+    <script src="index.js"></script>
+  </body>
+</html>
